@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Daniel.Su 苏翼作品详情页，按作品分类横向浏览完整视觉设计作品。"
+    />
+    <title>作品详情 | Daniel.Su</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body class="detail-page">
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="cursor-dot" aria-hidden="true"></div>
+
+    <header class="site-header detail-header" data-reveal>
+      <a class="brand" href="./index.html#works" aria-label="返回作品列表">
+        <span class="brand-mark"><img src="./assets/daniel-avatar.jpg" alt="" /></span>
+        <span class="brand-text">Back to Works</span>
+      </a>
+      <nav class="desktop-nav" aria-label="作品分类导航" id="category-nav"></nav>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu-panel" aria-label="打开菜单">
+        <span></span>
+        <span></span>
+      </button>
+    </header>
+
+    <aside class="menu-panel" id="menu-panel" aria-hidden="true">
+      <nav aria-label="移动端作品分类导航" id="mobile-category-nav"></nav>
+      <p>点击分类可切换作品专题，使用左右按钮或键盘方向键浏览作品图。</p>
+    </aside>
+
+    <main class="detail-main">
+      <section class="detail-hero">
+        <div class="detail-copy" data-reveal>
+          <p class="eyebrow" id="detail-kicker">Selected Works</p>
+          <h1 id="detail-title">作品详情</h1>
+          <p id="detail-description"></p>
+        </div>
+        <div class="detail-count" data-reveal>
+          <span id="current-index">01</span>
+          <span>/</span>
+          <span id="total-count">00</span>
+        </div>
+      </section>
+
+      <section class="carousel-shell" aria-label="作品轮播">
+        <button class="carousel-button prev" type="button" aria-label="上一张作品">‹</button>
+        <div class="carousel-viewport">
+          <div class="carousel-track" id="carousel-track"></div>
+        </div>
+        <button class="carousel-button next" type="button" aria-label="下一张作品">›</button>
+      </section>
+
+      <section class="thumb-section" aria-label="作品缩略图">
+        <div class="thumb-strip" id="thumb-strip"></div>
+      </section>
+
+      <section class="section detail-more">
+        <p class="section-kicker">All Categories</p>
+        <div class="detail-category-grid" id="category-grid"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© 2026 Daniel.Su / 苏翼</span>
+      <a href="./index.html#works">返回首页作品区</a>
+    </footer>
+
+    <script src="./work-detail.js" defer></script>
+  </body>
+</html>
